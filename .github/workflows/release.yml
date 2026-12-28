@@ -1,0 +1,43 @@
+name: Release
+
+# Push a tag such as v1.2.0 to publish a release. The attached archive holds
+# plain .dae files, so it builds without git or the daegz filter.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  publish:
+    needs: ci
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Unpack the gzipped .dae meshes
+        run: scripts/setup-git-filters.sh
+
+      - name: Pack the package
+        id: pack
+        run: |
+          name="$(sed -n 's:.*<name>\(.*\)</name>.*:\1:p' package.xml)"
+          version="$(sed -n 's:.*<version>\(.*\)</version>.*:\1:p' package.xml)"
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match version $version in package.xml"
+            exit 1
+          fi
+          git archive --format=tar --prefix="$name/" HEAD | gzip -9 > "$name-$version.tar.gz"
+          echo "archive=$name-$version.tar.gz" >> "$GITHUB_OUTPUT"
+
+      - name: Publish the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARCHIVE: ${{ steps.pack.outputs.archive }}
+        run: gh release create "$GITHUB_REF_NAME" "$ARCHIVE" --verify-tag --generate-notes

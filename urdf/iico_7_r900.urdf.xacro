@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="iico_7_r900">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:include filename="$(find kuka_robot_descriptions)/urdf/iico_7_r900_macro.xacro"/>
+  <link name="world"/>
+  <xacro:iico_7_r900 prefix="$(arg prefix)" parent="world">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:iico_7_r900>
+</robot>
