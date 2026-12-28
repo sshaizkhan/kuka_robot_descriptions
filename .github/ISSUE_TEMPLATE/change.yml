@@ -1,0 +1,23 @@
+name: Feature or improvement
+description: Something new, or something that should work better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or hard to do today? For whom?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: What should be different afterwards? Name the files or parts if you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures
+      description: Screenshots or sketches, for everything one can see.

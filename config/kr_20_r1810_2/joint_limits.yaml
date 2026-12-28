@@ -1,0 +1,38 @@
+# From kuka_cybertech_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.228859
+    max_position: 3.228859
+    has_velocity_limits: true
+    max_velocity: 3.4907
+  joint_2:
+    has_position_limits: true
+    min_position: -3.228859
+    max_position: 1.134464
+    has_velocity_limits: true
+    max_velocity: 2.9949
+  joint_3:
+    has_position_limits: true
+    min_position: -2.408554
+    max_position: 3.054326
+    has_velocity_limits: true
+    max_velocity: 3.3161
+  joint_4:
+    has_position_limits: true
+    min_position: -6.108652
+    max_position: 6.108652
+    has_velocity_limits: true
+    max_velocity: 7.5049
+  joint_5:
+    has_position_limits: true
+    min_position: -2.268928
+    max_position: 2.268928
+    has_velocity_limits: true
+    max_velocity: 7.5049
+  joint_6:
+    has_position_limits: true
+    min_position: -6.108652
+    max_position: 6.108652
+    has_velocity_limits: true
+    max_velocity: 10.9956

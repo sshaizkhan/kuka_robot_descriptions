@@ -1,0 +1,180 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- KUKA KR 8 R1440-2 arc HW, converted from kuka_cybertech_support of kroshu/kuka_robot_descriptions: see THIRD_PARTY.md -->
+  <xacro:macro name="kr_8_r1440_2_arc_hw" params="prefix parent *origin">
+
+    <joint name="${prefix}base_joint" type="fixed">
+      <xacro:insert_block name="origin"/>
+      <parent link="${parent}"/>
+      <child link="${prefix}base_link"/>
+    </joint>
+
+    <link name="${prefix}base_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/base_link.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/base_link.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}link_1">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/link_1.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/link_1.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}link_2">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/link_2.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/link_2.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}link_3">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/link_3.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/link_3.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}link_4">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/link_4.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/link_4.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}link_5">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/link_5.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/link_5.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="${prefix}link_6">
+      <visual>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/visual/link_6.dae" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <geometry>
+          <mesh filename="package://kuka_robot_descriptions/meshes/kr_8_r1440_2_arc_hw/collision/link_6.stl" scale="0.001 0.001 0.001"/>
+        </geometry>
+      </collision>
+    </link>
+
+    <joint name="${prefix}joint_1" type="revolute">
+      <parent link="${prefix}base_link"/>
+      <child link="${prefix}link_1"/>
+      <origin xyz="0 0 0.252" rpy="3.1415927 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-2.9670597" upper="2.9670597" effort="1296" velocity="3.8397"/>
+    </joint>
+
+    <joint name="${prefix}joint_2" type="revolute">
+      <parent link="${prefix}link_1"/>
+      <child link="${prefix}link_2"/>
+      <origin xyz="0.17 0.0705 -0.173" rpy="1.5707963 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-3.2288591" upper="1.134464" effort="1275.59" velocity="3.6652"/>
+    </joint>
+
+    <joint name="${prefix}joint_3" type="revolute">
+      <parent link="${prefix}link_2"/>
+      <child link="${prefix}link_3"/>
+      <origin xyz="0.61 0 0.006" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-2.0769418" upper="3.1590459" effort="248.615" velocity="4.7124"/>
+    </joint>
+
+    <joint name="${prefix}joint_4" type="revolute">
+      <parent link="${prefix}link_3"/>
+      <child link="${prefix}link_4"/>
+      <origin xyz="0.1086 -0.21 0.0645" rpy="1.5707963 0 -1.5707963"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-2.8797933" upper="2.8797933" effort="44.0443" velocity="7.5049"/>
+    </joint>
+
+    <joint name="${prefix}joint_5" type="revolute">
+      <parent link="${prefix}link_4"/>
+      <child link="${prefix}link_5"/>
+      <origin xyz="0 -0.0415 -0.5184" rpy="-1.5707963 1.5707963 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-2.0071286" upper="2.4434609" effort="34.3575" velocity="7.5049"/>
+    </joint>
+
+    <joint name="${prefix}joint_6" type="revolute">
+      <parent link="${prefix}link_5"/>
+      <child link="${prefix}link_6"/>
+      <origin xyz="0.0665 0 0.0415" rpy="1.5707963 0 -1.5707963"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="-6.1086524" upper="6.1086524" effort="36.6552" velocity="10.971"/>
+    </joint>
+
+    <link name="${prefix}flange"/>
+    <joint name="${prefix}link_6-flange" type="fixed">
+      <parent link="${prefix}link_6"/>
+      <child link="${prefix}flange"/>
+      <origin xyz="0 0 -0.0135" rpy="3.1415927 0 3.1415927"/>
+    </joint>
+    <link name="${prefix}tool0"/>
+    <joint name="${prefix}flange-tool0" type="fixed">
+      <parent link="${prefix}flange"/>
+      <child link="${prefix}tool0"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+    </joint>
+
+  </xacro:macro>
+</robot>

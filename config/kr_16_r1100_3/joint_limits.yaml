@@ -1,0 +1,38 @@
+# From kuka_agilus_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -2.967100
+    max_position: 2.967100
+    has_velocity_limits: true
+    max_velocity: 5.0615
+  joint_2:
+    has_position_limits: true
+    min_position: -3.403400
+    max_position: 0.959900
+    has_velocity_limits: true
+    max_velocity: 4.7124
+  joint_3:
+    has_position_limits: true
+    min_position: -2.007100
+    max_position: 2.879800
+    has_velocity_limits: true
+    max_velocity: 4.7124
+  joint_4:
+    has_position_limits: true
+    min_position: -3.490700
+    max_position: 3.490700
+    has_velocity_limits: true
+    max_velocity: 7.5049
+  joint_5:
+    has_position_limits: true
+    min_position: -2.094400
+    max_position: 2.094400
+    has_velocity_limits: true
+    max_velocity: 7.8540
+  joint_6:
+    has_position_limits: true
+    min_position: -6.108700
+    max_position: 6.108700
+    has_velocity_limits: true
+    max_velocity: 12.2173

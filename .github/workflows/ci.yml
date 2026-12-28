@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+  workflow_call: # release.yml runs the same checks
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# The checks themselves are in the Robot Description Setup Assistant, for all robot packages.
+jobs:
+  lint:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: sshaizkhan/robot-description-setup-assistant/.github/actions/lint-robot-package@5cd842dc3be2619f873be94360d4b5f734430884
+
+  build-and-test:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        distro: [humble, jazzy]
+    container: ros:${{ matrix.distro }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: sshaizkhan/robot-description-setup-assistant/.github/actions/test-robot-package@5cd842dc3be2619f873be94360d4b5f734430884
+        with:
+          size-limit-mb: 90
+          rviz-arguments: description_file:=kr_10_r1420.urdf.xacro

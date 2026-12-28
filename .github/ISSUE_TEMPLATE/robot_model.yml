@@ -1,0 +1,36 @@
+name: Problem with a robot model
+description: A robot looks wrong, moves wrong, or does not load
+labels: [bug]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Robot model
+      description: The name of its folder in meshes/, or of its file in urdf/.
+      placeholder: kr_10_r1420
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: For example a broken mesh, a wrong joint limit or a part in the wrong place. Paste error messages as text.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Correct values
+      description: What it should be, with a link to the data sheet if you have one.
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures
+      description: A screenshot from RViz or the web viewer.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Ubuntu 22.04, ROS 2 Humble, commit 263ac6d

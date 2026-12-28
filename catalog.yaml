@@ -1,0 +1,68 @@
+# The robots of this package, for the Robot Description Setup Assistant. The format is explained in
+# https://github.com/sshaizkhan/robot-description-setup-assistant/blob/master/docs/catalog.md
+#
+# Payload, reach, weight and repeatability are data sheet figures, for the most part looked up in
+# https://robodk.com/library. The reach was compared with the URDF. Unknown values are left out.
+catalog_version: 1
+brands:
+  kuka:
+    name: KUKA
+    website: https://www.kuka.com
+    repository: https://github.com/sshaizkhan/kuka_robot_descriptions
+    parts:
+      iico_12_r1260: {name: KUKA LBR iico 12 R1260, axes: 6, payload_kg: 12, reach_mm: 1260, collaborative: true}
+      iico_7_r900: {name: KUKA LBR iico 7 R900, axes: 6, payload_kg: 7, reach_mm: 900, collaborative: true}
+      iisy_11_r1300: {name: KUKA LBR iisy 11 R1300, axes: 6, payload_kg: 11, reach_mm: 1300, weight_kg: 46, repeatability_mm: 0.1, collaborative: true}
+      iisy_15_r930: {name: KUKA LBR iisy 15 R930, axes: 6, payload_kg: 15, reach_mm: 930, weight_kg: 43, repeatability_mm: 0.1, collaborative: true}
+      iisy_3_r760: {name: KUKA LBR iisy 3 R760, axes: 6, payload_kg: 3, reach_mm: 760, weight_kg: 23, repeatability_mm: 0.1, collaborative: true}
+      iisy_8_r930: {name: KUKA LBR iisy 8 R930, axes: 6, payload_kg: 8, reach_mm: 930, collaborative: true}
+      kr_10_r1100_2: {name: KUKA KR 10 R1100-2, axes: 6, payload_kg: 11, reach_mm: 1101, weight_kg: 56, repeatability_mm: 0.02}
+      kr_10_r1100_3: {name: KUKA KR 10 R1100-3, axes: 6, payload_kg: 10, reach_mm: 1100}
+      kr_10_r1100_sixx: {name: KUKA KR 10 R1100 sixx, axes: 6, payload_kg: 10, reach_mm: 1101, weight_kg: 54, repeatability_mm: 0.03}
+      kr_10_r1420: {name: KUKA KR 10 R1420, axes: 6, payload_kg: 10, reach_mm: 1420, weight_kg: 160, repeatability_mm: 0.04}
+      kr_10_r900_2: {name: KUKA KR 10 R900-2, axes: 6, payload_kg: 10, reach_mm: 901, weight_kg: 52, repeatability_mm: 0.03}
+      kr_120_r2500_pro: {name: KUKA KR 120 R2500 pro, axes: 6, payload_kg: 120, reach_mm: 2500, weight_kg: 1049, repeatability_mm: 0.06}
+      kr_120_r2700_2: {name: KUKA KR 120 R2700-2, axes: 6, payload_kg: 120, reach_mm: 2701, weight_kg: 1069, repeatability_mm: 0.05}
+      kr_12_r1450_3_hw: {name: KUKA KR 12 R1450-3 HW, axes: 6, payload_kg: 12, reach_mm: 1450}
+      kr_13_r900_3: {name: KUKA KR 13 R900-3, axes: 6, payload_kg: 13, reach_mm: 900}
+      kr_150_2: {name: KUKA KR 150-2, axes: 6, payload_kg: 150, reach_mm: 2700, weight_kg: 1245, repeatability_mm: 0.06}
+      kr_150_r3100_2: {name: KUKA KR 150 R3100-2, axes: 6, payload_kg: 150, reach_mm: 3100, weight_kg: 1105, repeatability_mm: 0.05}
+      kr_16_2: {name: KUKA KR 16-2, axes: 6, payload_kg: 16, reach_mm: 1611, weight_kg: 235, repeatability_mm: 0.05}
+      kr_16_r1100_3: {name: KUKA KR 16 R1100-3, axes: 6, payload_kg: 16, reach_mm: 1100}
+      kr_16_r1610_2: {name: KUKA KR 16 R1610-2, axes: 6, payload_kg: 16, reach_mm: 1610}
+      kr_16_r2010_2: {name: KUKA KR 16 R2010-2, axes: 6, payload_kg: 16, reach_mm: 2010}
+      kr_20_r1810_2: {name: KUKA KR 20 R1810-2, axes: 6, payload_kg: 20, reach_mm: 1810}
+      kr_20_r1820_2_e: {name: KUKA KR 20 R1820-2 E, axes: 6, payload_kg: 20, reach_mm: 1820}
+      kr_20_r3100: {name: KUKA KR 20 R3100, axes: 6, payload_kg: 20, reach_mm: 3101, weight_kg: 559, repeatability_mm: 0.05}
+      kr_210_r2700_2: {name: KUKA KR 210 R2700-2, axes: 6, payload_kg: 210, reach_mm: 2701, weight_kg: 1077, repeatability_mm: 0.05}
+      kr_210_r2700_extra: {name: KUKA KR 210 R2700 extra, axes: 6, payload_kg: 210, reach_mm: 2696, weight_kg: 1068, repeatability_mm: 0.06}
+      kr_210_r3100_2: {name: KUKA KR 210 R3100-2, axes: 6, payload_kg: 210, reach_mm: 3100}
+      kr_210_r3100_ultra: {name: KUKA KR 210 R3100 ultra, axes: 6, payload_kg: 210, reach_mm: 3095, weight_kg: 1154, repeatability_mm: 0.06}
+      kr_210_r3300_2_k: {name: KUKA KR 210 R3300-2 K, axes: 6, payload_kg: 210, reach_mm: 3300}
+      kr_240_r2900_2: {name: KUKA KR 240 R2900-2, axes: 6, payload_kg: 240, reach_mm: 2900}
+      kr_240_r3330: {name: KUKA KR 240 R3330, axes: 6, payload_kg: 240, reach_mm: 3326, weight_kg: 2421, repeatability_mm: 0.08}
+      kr_300_r2700_2: {name: KUKA KR 300 R2700-2, axes: 6, payload_kg: 300, reach_mm: 2701, weight_kg: 1101, repeatability_mm: 0.05}
+      kr_300_r2800_2_mt: {name: KUKA KR 300 R2800-2 MT, axes: 6, payload_kg: 300, reach_mm: 2800}
+      kr_30_r2100: {name: KUKA KR 30 R2100, axes: 6, payload_kg: 30, reach_mm: 2100, weight_kg: 533, repeatability_mm: 0.05}
+      kr_340_r3400_2: {name: KUKA KR 340 R3400-2, axes: 6, payload_kg: 340, reach_mm: 3400, weight_kg: 1728, repeatability_mm: 0.08}
+      kr_35_r1840_3: {name: KUKA KR 35 R1840-3, axes: 6, payload_kg: 35, reach_mm: 1840}
+      kr_35_r1840_3_hw: {name: KUKA KR 35 R1840-3 HW, axes: 6, payload_kg: 35, reach_mm: 1840}
+      kr_360_r2830: {name: KUKA KR 360 R2830, axes: 6, payload_kg: 360, reach_mm: 2826, weight_kg: 2385, repeatability_mm: 0.08}
+      kr_3_r540: {name: KUKA KR 3 R540, axes: 6, payload_kg: 3, reach_mm: 541, weight_kg: 26, repeatability_mm: 0.02}
+      kr_4_r600: {name: KUKA KR 4 R600, axes: 6, payload_kg: 4.6, reach_mm: 601, weight_kg: 24, repeatability_mm: 0.015}
+      kr_500_r2800_2: {name: KUKA KR 500 R2800-2, axes: 6, payload_kg: 500, reach_mm: 2800, weight_kg: 1671, repeatability_mm: 0.08}
+      kr_50_r2100: {name: KUKA KR 50 R2100, axes: 6, payload_kg: 50, reach_mm: 2101, weight_kg: 665, repeatability_mm: 0.05}
+      kr_50_r2500: {name: KUKA KR 50 R2500, axes: 6, payload_kg: 50, reach_mm: 2500, weight_kg: 559, repeatability_mm: 0.05}
+      kr_560_r3100_2: {name: KUKA KR 560 R3100-2, axes: 6, payload_kg: 560, reach_mm: 3100, weight_kg: 2170, repeatability_mm: 0.08}
+      kr_5_arc: {name: KUKA KR 5 arc, axes: 6, payload_kg: 5, reach_mm: 1411, weight_kg: 127, repeatability_mm: 0.04}
+      kr_600_r2830: {name: KUKA KR 600 R2830, axes: 6, payload_kg: 600, reach_mm: 2830, weight_kg: 2650, repeatability_mm: 0.08}
+      kr_6_r700_2: {name: KUKA KR 6 R700-2, axes: 6, payload_kg: 6.8, reach_mm: 726, weight_kg: 53, repeatability_mm: 0.02}
+      kr_6_r700_sixx: {name: KUKA KR 6 R700 sixx, axes: 6, payload_kg: 6, reach_mm: 707, weight_kg: 50, repeatability_mm: 0.03}
+      kr_6_r900_2: {name: KUKA KR 6 R900-2, axes: 6, payload_kg: 6.5, reach_mm: 901, weight_kg: 55, repeatability_mm: 0.02}
+      kr_6_r900_sixx: {name: KUKA KR 6 R900 sixx, axes: 6, payload_kg: 6, reach_mm: 901, weight_kg: 52, repeatability_mm: 0.03}
+      kr_70_r2100: {name: KUKA KR 70 R2100, axes: 6, payload_kg: 70, reach_mm: 2101, weight_kg: 536, repeatability_mm: 0.05}
+      kr_7_r900_3: {name: KUKA KR 7 R900-3, axes: 6, payload_kg: 7, reach_mm: 900}
+      kr_800_r2800_2: {name: KUKA KR 800 R2800-2, axes: 6, payload_kg: 800, reach_mm: 2800, weight_kg: 2400, repeatability_mm: 0.08}
+      kr_8_r1440_2_arc_hw: {name: KUKA KR 8 R1440-2 arc HW, axes: 6, payload_kg: 8, reach_mm: 1441, repeatability_mm: 0.04}
+      kr_8_r2100_2_arc_hw: {name: KUKA KR 8 R2100-2 arc HW, axes: 6, payload_kg: 8, reach_mm: 2101, weight_kg: 260, repeatability_mm: 0.04}
+      lbr_iiwa_14_r820: {name: KUKA LBR iiwa 14 R820, axes: 7, payload_kg: 14, reach_mm: 820, weight_kg: 30, repeatability_mm: 0.1, collaborative: true}

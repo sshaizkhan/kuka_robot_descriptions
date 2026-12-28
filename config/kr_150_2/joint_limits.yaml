@@ -1,0 +1,38 @@
+# From kuka_kr150_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.228859
+    max_position: 3.228859
+    has_velocity_limits: true
+    max_velocity: 1.9199
+  joint_2:
+    has_position_limits: true
+    min_position: -2.548181
+    max_position: 0.000000
+    has_velocity_limits: true
+    max_velocity: 1.9199
+  joint_3:
+    has_position_limits: true
+    min_position: -2.076942
+    max_position: 2.705260
+    has_velocity_limits: true
+    max_velocity: 1.7453
+  joint_4:
+    has_position_limits: true
+    min_position: -6.108652
+    max_position: 6.108652
+    has_velocity_limits: true
+    max_velocity: 2.9671
+  joint_5:
+    has_position_limits: true
+    min_position: -2.181662
+    max_position: 2.181662
+    has_velocity_limits: true
+    max_velocity: 2.9671
+  joint_6:
+    has_position_limits: true
+    min_position: -6.108652
+    max_position: 6.108652
+    has_velocity_limits: true
+    max_velocity: 4.1539
