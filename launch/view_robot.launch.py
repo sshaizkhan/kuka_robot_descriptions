@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """View a robot in RViz with a joint slider GUI.
 
-  ros2 launch kuka_robot_descriptions view_robot.launch.py
-  ros2 launch kuka_robot_descriptions view_robot.launch.py description_file:=<model>.urdf.xacro
+  ros2 launch kuka_extra_descriptions view_robot.launch.py
+  ros2 launch kuka_extra_descriptions view_robot.launch.py description_file:=<model>.urdf.xacro
 """
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument
@@ -22,7 +22,7 @@ def generate_launch_description():
         " ", "prefix:=", prefix])}
     rviz = PathJoinSubstitution([FindPackageShare(pkg), "rviz", "view_robot.rviz"])
     return LaunchDescription([
-        DeclareLaunchArgument("description_package", default_value="kuka_robot_descriptions"),
+        DeclareLaunchArgument("description_package", default_value="kuka_extra_descriptions"),
         DeclareLaunchArgument("description_file", default_value="kr_10_r1420.urdf.xacro",
                               description="model file in urdf/ (e.g. kr_10_r1420.urdf.xacro)"),
         DeclareLaunchArgument("prefix", default_value=""),

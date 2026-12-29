@@ -35,5 +35,5 @@ jobs:
       - uses: actions/checkout@v7
       - uses: sshaizkhan/robot-description-setup-assistant/.github/actions/test-robot-package@5cd842dc3be2619f873be94360d4b5f734430884
         with:
-          size-limit-mb: 90
+          size-limit-mb: 25
           rviz-arguments: description_file:=kr_10_r1420.urdf.xacro

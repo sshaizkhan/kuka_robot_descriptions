@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.8)
-project(kuka_robot_descriptions)
+project(kuka_extra_descriptions)
 find_package(ament_cmake REQUIRED)
 install(DIRECTORY urdf launch rviz config meshes images LICENSES DESTINATION share/${PROJECT_NAME})
 install(FILES LICENSE THIRD_PARTY.md catalog.yaml DESTINATION share/${PROJECT_NAME})
