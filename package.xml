@@ -1,9 +1,10 @@
 <?xml version="1.0"?>
 <package format="3">
-  <name>kuka_robot_descriptions</name>
-  <version>1.0.0</version>
+  <name>kuka_extra_descriptions</name>
+  <version>2.0.0</version>
   <description>
-    URDF/xacro descriptions, meshes and joint limits for KUKA robots.
+    URDF/xacro descriptions, meshes and joint limits for KUKA robots that
+    kroshu/kuka_robot_descriptions does not have, or has with a flaw.
   </description>
   <maintainer email="sshaizkhan@gmail.com">Shahwaz Khan</maintainer>
   <license file="LICENSE">BSD-3-Clause</license>

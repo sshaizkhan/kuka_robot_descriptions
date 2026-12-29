@@ -14,13 +14,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/base_link.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/base_link.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/base_link.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/base_link.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>
@@ -29,13 +29,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/link_1.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/link_1.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/link_1.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/link_1.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>
@@ -44,13 +44,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/link_2.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/link_2.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/link_2.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/link_2.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>
@@ -59,13 +59,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/link_3.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/link_3.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/link_3.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/link_3.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>
@@ -74,13 +74,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/link_4.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/link_4.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/link_4.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/link_4.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>
@@ -89,13 +89,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/link_5.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/link_5.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/link_5.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/link_5.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>
@@ -104,13 +104,13 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/visual/link_6.dae" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/visual/link_6.dae" scale="0.001 0.001 0.001"/>
         </geometry>
       </visual>
       <collision>
         <origin xyz="0 0 0" rpy="0 0 0"/>
         <geometry>
-          <mesh filename="package://kuka_robot_descriptions/meshes/kr_30_r2100/collision/link_6.stl" scale="0.001 0.001 0.001"/>
+          <mesh filename="package://kuka_extra_descriptions/meshes/kr_30_r2100/collision/link_6.stl" scale="0.001 0.001 0.001"/>
         </geometry>
       </collision>
     </link>

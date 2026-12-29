@@ -1,9 +1,0 @@
-<?xml version="1.0"?>
-<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="kr_20_r1820_2_e">
-  <xacro:arg name="prefix" default=""/>
-  <xacro:include filename="$(find kuka_robot_descriptions)/urdf/kr_20_r1820_2_e_macro.xacro"/>
-  <link name="world"/>
-  <xacro:kr_20_r1820_2_e prefix="$(arg prefix)" parent="world">
-    <origin xyz="0 0 0" rpy="0 0 0"/>
-  </xacro:kr_20_r1820_2_e>
-</robot>
